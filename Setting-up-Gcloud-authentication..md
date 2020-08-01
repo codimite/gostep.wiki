@@ -1,0 +1,5 @@
+Gostep requires an Google cloud project that has Cloud functions API and Cloud storage service enabled and an account that can create a service account assigning project editor roles.
+
+To setup authentication for your cloud functions project,
+1. First login to your GCP account using gcloud CLI. Do `gcloud auth login` and follow the steps.
+2. Then select the gcloud project that you want to create cloud functions. To get a list of gcloud projects use `gcloud projects list` or `gostep gcloud projects`. You can select a project by doing `gcloud config set project <project id>`.
