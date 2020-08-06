@@ -7,6 +7,8 @@ Use `allow-all` keyword to set cloud function invoking to public.
 * Available environments for env are "java/plain", "java/spring", "python", "nodejs"
 * Available invoke types are "http", "pubsub", "storage"   
 
+For `pubsub` and `storage` invoking types please refer and configure 'eventTrigger' settings in `function.json`. For further explanations please refer [Google cloud function resource object](https://cloud.google.com/functions/docs/reference/rest/v1/projects.locations.functions#CloudFunction).   
+
 This will initiate your functions in `<YOUR_WORKSPACE_DIR>/src` directory. Now you can implement the business logic in the bootstrapped gostep service and deploy it.   
 
 
