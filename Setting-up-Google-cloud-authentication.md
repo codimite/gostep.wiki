@@ -7,4 +7,4 @@ To setup authentication for your cloud functions project,
 4. Verify generated credentials by doing `gostep auth show` or if you are outside the workspace directory `gostep auth show inside <WORKSPACE_DIR>`.
 
 
-[>>> Creating a gostep project](https://github.com/codimite/gostep/wiki/Creating-a-project)
+[>>> Creating a gostep project](https://github.com/codimite/gostep/wiki/Bootstrap-a-gostep-project)
