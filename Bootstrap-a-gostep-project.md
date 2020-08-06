@@ -24,4 +24,6 @@ This will create a project specifications file in your workspace directory as be
     "templates": {},
     "services": {}
 }
-```
+```   
+
+[>>> Bootstrap a cloud function](https://github.com/codimite/gostep/wiki/Bootstrap-a-cloud-function)
