@@ -1,4 +1,4 @@
-[<<< Authentication](https://github.com/codimite/gostep/wiki/Setting-up-Google-cloud-authentication)
+[<<< Setting up Google cloud authentication](https://github.com/codimite/gostep/wiki/Setting-up-Google-cloud-authentication)
 
 
 If you have successfully [created credentials](https://github.com/codimite/gostep/wiki/Setting-up-Google-cloud-authentication) for your gostep cloud functions project, nest step is to create a gostep project.
