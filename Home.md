@@ -8,4 +8,4 @@ Welcome to the gostep wiki!
 4. [Deploy cloud functions](https://github.com/codimite/gostep/wiki/Deploy-cloud-functions)
 
 
-{>>> Let's start](https://github.com/codimite/gostep/wiki/Setting-up-Google-cloud-authentication)
+[>>> Let's start](https://github.com/codimite/gostep/wiki/Setting-up-Google-cloud-authentication)
