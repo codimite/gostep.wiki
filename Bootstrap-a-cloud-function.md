@@ -10,4 +10,4 @@ Use `allow-all` keyword to set cloud function invoking to public.
 This will initiate your functions in `<YOUR_WORKSPACE_DIR>/src` directory. Now you can implement the business logic in the bootstrapped gostep service and deploy it.   
 
 
-[>>> Deploy cloud functions]()
+[>>> Deploy cloud functions](https://github.com/codimite/gostep/wiki/Deploy-cloud-functions)
